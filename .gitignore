@@ -1,0 +1,21 @@
+# 字节码 / 构建中间产物
+__pycache__/
+*.py[cod]
+*.spec
+build/
+
+# 运行时产生的敏感数据
+backups/
+*.key
+key.b64
+.env
+field_config.json
+
+# 本地打包的源码压缩包（GitHub 自带 Download ZIP，不重复提交）
+/字段加密工具.zip
+
+# 编辑器 / 系统
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

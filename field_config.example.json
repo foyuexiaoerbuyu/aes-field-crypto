@@ -1,0 +1,22 @@
+{
+  "key_column": "id",
+  "batch_size": 500,
+  "backup_dir": "backups",
+  "hash_key_env": "INDEX_HASH_KEY",
+  "tables": [
+    {
+      "table": "user_info",
+      "fields": ["phone", "id_card"],
+      "where": "",
+      "hash_fields": {
+        "phone": "phone_hash"
+      }
+    },
+    {
+      "table": "order_info",
+      "fields": ["receiver_address", "receiver_phone"],
+      "where": "create_time >= '2025-01-01'",
+      "hash_fields": {}
+    }
+  ]
+}
